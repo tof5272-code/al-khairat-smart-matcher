@@ -1,0 +1,5 @@
+{
+  "name": "Al-Khairat Smart Matcher",
+  "description": "A next-generation data matching system for Al-Khairat Gas Power Station, powered by Gemini AI for intelligent fuzzy matching and discrepancy analysis.",
+  "requestFramePermissions": []
+}
